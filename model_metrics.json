@@ -1,0 +1,11 @@
+{
+  "test_metrics": {
+    "Accuracy": 0.7025,
+    "Precision": 0.7245355541319667,
+    "Recall": 0.8726851851851852,
+    "F1-score": 0.791739586979349,
+    "ROC-AUC": 0.7312107621352413
+  },
+  "baseline_accuracy": 0.648,
+  "rows": 10000
+}
